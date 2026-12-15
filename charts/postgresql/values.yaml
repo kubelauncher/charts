@@ -39,7 +39,7 @@ image:
   repository: kubelauncher/postgresql
   # renovate: image=ghcr.io/kubelauncher/postgresql
   tag: "17.11"
-  digest: "sha256:e1d24c7b2e8915040fad9d7ead89b78da9b3a9e8c7af61b79d2b517e750e7f11"
+  digest: "sha256:af294586fcb8ba9dbb23f09781b8bbd52954bd66f855e26ece31964fc8963df2"
   pullPolicy: Always
   pullSecrets: []
 
