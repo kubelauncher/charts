@@ -11,9 +11,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 5.0.9
-    created: "2026-12-15T12:38:28.436635484Z"
+    created: "2026-12-15T12:41:37.61337873Z"
     description: Apache Cassandra distributed NoSQL database
-    digest: 027b7046523f84fea87672d843922800cf1c4637c0ad027db5e4e4b50f7699a0
+    digest: fabb35c63d647c6ee6b6eb7246b0ae1171ebd8352f1e7bf5db10f82206ec61bb
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/apachecassandra
     keywords:
@@ -1120,9 +1120,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 3.7.2
-    created: "2026-12-15T12:38:28.437217871Z"
+    created: "2026-12-15T12:41:37.614223934Z"
     description: etcd distributed key-value store
-    digest: 90a07569b0e5f337ee291b23d0cc6046a61e8c4d9820db6a44a29e043c435df6
+    digest: 97dec2ee41cce074521e1d2a201a03bb4676ec11a9dd6ac9ad23734684e2edf4
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/etcd
     keywords:
@@ -2241,9 +2241,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 3.9.0
-    created: "2026-12-15T12:38:28.437724816Z"
+    created: "2026-12-15T12:41:37.614903249Z"
     description: Apache Kafka distributed streaming platform
-    digest: 065b78c8cdd101acbc4b3a1b1a7955e89823b64f0f1f1e25dc5ae4020eedab61
+    digest: ba3f8211dd216a56f5ddd9eea3e4a4bed1cf5ba492e17fce9602ce2ca50c8627
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/apachekafka
     keywords:
@@ -3286,9 +3286,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 26.8.2
-    created: "2026-12-15T12:38:28.438413259Z"
+    created: "2026-12-15T12:41:37.615820698Z"
     description: Keycloak identity and access management
-    digest: 935ffb9eb11c63ebbb276f16a97cb990a4ed13f52a2384cf6af50c68d3dcfd22
+    digest: cd4d1a8c73ef182b561c660a4872eabcda4e6177164496f7a685312bcb09c627
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/keycloak
     keywords:
@@ -4889,9 +4889,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 1.37.1
-    created: "2026-12-15T12:38:28.438766643Z"
+    created: "2026-12-15T12:41:37.616340172Z"
     description: Kubectl CLI utility container for Kubernetes jobs and CronJobs
-    digest: ef2409fe6990ca4be93958999937d9f7c7326ba1239040b5c9a6068cdd67145d
+    digest: 7f6e05cb81945d7b5962b481195c7335efeab23a2c11527db0d8f176e4939fd1
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/kubernetes
     keywords:
@@ -6025,9 +6025,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 13.0.2
-    created: "2026-12-15T12:38:28.439530946Z"
+    created: "2026-12-15T12:41:37.617407158Z"
     description: MariaDB relational database
-    digest: be5e368de6516f3ff125aabdcf8b101a33da22ca87a2737d6e19a65f71d7e4df
+    digest: bfd7a573a0447ea2d38cfae9aa495aada7b0c7e99d5de06348aed997f016a94e
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/mariadb
     keywords:
@@ -7228,9 +7228,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 1.6.45
-    created: "2026-12-15T12:38:28.440059187Z"
+    created: "2026-12-15T12:41:37.618036493Z"
     description: Memcached in-memory caching system
-    digest: 4ff32390995248df6027ffd9687694154a85e551d1a11fb621faa48ae3880b91
+    digest: 8db748f6eca529b0465e644fa2124a51739dc4c3cf39bbe309e82190a7550d04
     home: https://github.com/kubelauncher/charts
     icon: https://www.vectorlogo.zone/logos/memcached/memcached-icon.svg
     keywords:
@@ -8395,9 +8395,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 9.0.4
-    created: "2026-12-15T12:38:28.441068797Z"
+    created: "2026-12-15T12:41:37.620424914Z"
     description: MongoDB document database
-    digest: 12ba9b00b15e265c717c793768c28943c5dbc5cfdde9d76813ef928ff1bc025c
+    digest: a0737e4fe368ffd7149cfdf1f529eddca18722e191e7e5b10d1b34678e422b68
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/mongodb
     keywords:
@@ -9588,9 +9588,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 8.4.11
-    created: "2026-12-15T12:38:28.442926948Z"
+    created: "2026-12-15T12:41:37.62195761Z"
     description: MySQL relational database
-    digest: eab40f40bbb93fdfbd6725565bf8cb17d7ed3f46b2047fba3f6cfca6aa3b4472
+    digest: bafe1677a0731921dcffebfa167eb14a03959552a76e6b0106f5dc0935ce9b3f
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/mysql
     keywords:
@@ -10535,9 +10535,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 2.6.10
-    created: "2026-12-15T12:38:28.443509237Z"
+    created: "2026-12-15T12:41:37.622966694Z"
     description: OpenLDAP directory service
-    digest: 953eeb3f5c5e5e40d80d6e7503e3b5e2057a20f7bfe1185a9c8a2371c6f716b4
+    digest: 80aa2bab179ac28ad42c0ff0ba97708348d1d89ce4c1ed854fe9f178918f8c18
     home: https://github.com/kubelauncher/charts
     icon: https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/svg/openldap.svg
     keywords:
@@ -10834,9 +10834,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: "17.11"
-    created: "2026-12-15T12:38:28.444328272Z"
+    created: "2026-12-15T12:41:37.623987332Z"
     description: PostgreSQL relational database
-    digest: dc73a1835f95ed0e48dd7066401ec62c4307e50270236956fbad88c164175b8c
+    digest: 7c08a75e8c76a3972caeed8e2124c11fe4504c069900048381531d0c5e3f8933
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/postgresql
     keywords:
@@ -11621,9 +11621,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 4.3.6
-    created: "2026-12-15T12:38:28.445030624Z"
+    created: "2026-12-15T12:41:37.62481399Z"
     description: RabbitMQ message broker
-    digest: 2c0a943028c79dde91e7d9ee8f1e67c06462d2515e7cdff224ca8af69935c865
+    digest: 147514950650dfc22fe51b0129c4da1590a939a9aa01fbffc466bf02911249eb
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/rabbitmq
     keywords:
@@ -12983,9 +12983,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 8.10.2
-    created: "2026-12-15T12:38:28.446221356Z"
+    created: "2026-12-15T12:41:37.626160831Z"
     description: Redis in-memory data store
-    digest: e713d265ec17d1b914bd7ea0e8c7bc8f41fea20a1bd893cde0efe085c2ad2e6a
+    digest: a71e085e57c4a13e6a27f7cb8ef2ec0914ca047e389fb9df6039f2f1c5f456c7
     home: https://github.com/kubelauncher/charts
     icon: https://cdn.simpleicons.org/redis
     keywords:
@@ -14337,9 +14337,9 @@ entries:
         url: https://kubelauncher.github.io/charts/cosign.pub
     apiVersion: v2
     appVersion: 3.9.3
-    created: "2026-12-15T12:38:28.446750284Z"
+    created: "2026-12-15T12:41:37.626858994Z"
     description: Apache ZooKeeper distributed coordination service
-    digest: 3e7e91159a14453f04f24758f86a68f59bb82e3143c49df38e13629140fd6151
+    digest: 546be32e1f7f30209a847d42afbfa155d23e8e69f4ce932794b5b94846642e5a
     home: https://github.com/kubelauncher/charts
     icon: https://www.vectorlogo.zone/logos/apache_zookeeper/apache_zookeeper-icon.svg
     keywords:
@@ -15211,4 +15211,4 @@ entries:
     urls:
     - https://kubelauncher.github.io/charts/zookeeper-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-15T12:38:28.435839225Z"
+generated: "2026-12-15T12:41:37.612461905Z"
