@@ -107,7 +107,7 @@ helm uninstall my-mysql
 | global.mysql.auth.username | string | `""` |  |
 | global.mysql.service.ports.mysql | string | `""` |  |
 | global.storageClass | string | `""` |  |
-| image.digest | string | `"sha256:b9374a84635d776e3ff76fc2bc6922b8bd0d3a9704ad68fb9e2e706adb87933d"` |  |
+| image.digest | string | `"sha256:5dd212afef8798db35f3ac6697018cc995b9bfd03994518a45b6bed39720c3ab"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
