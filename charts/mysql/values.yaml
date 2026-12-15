@@ -39,7 +39,7 @@ image:
   repository: kubelauncher/mysql
   # renovate: image=ghcr.io/kubelauncher/mysql
   tag: "8.4.11"
-  digest: "sha256:b9374a84635d776e3ff76fc2bc6922b8bd0d3a9704ad68fb9e2e706adb87933d"
+  digest: "sha256:5dd212afef8798db35f3ac6697018cc995b9bfd03994518a45b6bed39720c3ab"
   pullPolicy: Always
   pullSecrets: []
 
