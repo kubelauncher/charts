@@ -73,7 +73,7 @@ helm uninstall my-memcached
 | fullnameOverride | string | `""` |  |
 | global.imagePullSecrets | list | `[]` |  |
 | global.imageRegistry | string | `""` |  |
-| image.digest | string | `"sha256:b5cb71f64146d0e3b96441fe01cf7633ebb3378cf5a84c178e02bfb949271ad1"` |  |
+| image.digest | string | `"sha256:e2f0303dbf9d42005ea6154bf92d8a66e1e69430af26e23896e646859b2fcb79"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
