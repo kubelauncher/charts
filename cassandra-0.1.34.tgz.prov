@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: added
+      description: Add CASSANDRA_REPLACE_ADDRESS env var for pod rejoin failures in Kubernetes
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 5.0.9
+description: Apache Cassandra distributed NoSQL database
+home: https://github.com/kubelauncher/charts
+icon: https://cdn.simpleicons.org/apachecassandra
+keywords:
+- - cassandra
+- - nosql
+- - database
+- - wide-column
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: cassandra
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.1.34
+
+...
+files:
+  cassandra-0.1.34.tgz: sha256:6403bc484679ef18b8ee26e8e82e72c5ce10ef5d0305939ec33609381bc93d70
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIPAjCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jn3gRbHTPd6ux/LjMd+d0dQCg/e4jJoL0aPIGeNWOq0NQW
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAMM4QAMXDCqp4TO4tWhGVR9kgbYeJl09C
+HWZMsNTdKsKKXqHiMZ3vCyDkq2odjnpWn0joaKhRlbTEy2FhqDTTyCNm3SSdVgRF
+IhxeBAB9SQerO6gi+z0WfWc+uUpCL87HxrDz398xBSLsqmOulkprktdZ0qOo2f5V
+3So3GMPCWklJWEMMPgNERKSERPAeObrbNH7kNY9NO13sD9RZanCn9+qdEkjN4H0I
+dw9buzKgKlA6bFLPyrpH0wNeZDITP4+NgKqYzZLutjfR5nlDjvzJ8BXlBfPmGU0D
+sDWqsXtcg7QNzVzMjGdx47yRYdA5WsmIfHMGIrDJfoUv6idFqpmMXlaGae+ssxTA
+tTPC9V6NQa7hqmVyO1YyiBnjbpxiyzwg0S07QuYKHBiKKgYZLlkLpdO+phBZpJvJ
+46m8XSIEKUW0IskLk+l+SkXct6Eh0WkjeGw0sz5BFrEnNWjb76bPXezPkwq3iNsF
+lOq8kPnlpELTijghKJrnws6smWQPVCSX1nZnRG4vZv7DxZsKyU7rmY8MkzmbhbO0
+fJOXR0cADPXWiJAQoVy2SlcRsLkUZ2i42KOcrxYa9ACVUZNHOHiAvYjCwfJ1KVKi
+Nk2d/iyNbNG5E3J1j6m0GsM5Q/6D3GQMbEoBv2NJhVXOTExKONxVWhp/4b+T7DvS
+HpR1wFd9yYvYpLlm
+-----END PGP SIGNATURE-----

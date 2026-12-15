@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: fixed
+      description: Pin the maintained 2.6.10 image, which caps the open-files limit so slapd starts on containerd 2.x
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 2.6.10
+description: OpenLDAP directory service
+home: https://github.com/kubelauncher/charts
+icon: https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/svg/openldap.svg
+keywords:
+- - openldap
+- - ldap
+- - directory
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: openldap
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.2.1
+
+...
+files:
+  openldap-0.2.1.tgz: sha256:bd414955e7a4d7ebd77d6644c81ad8d70bad16332d6757820c79ae0f30f7e5b7
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIPAkCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jnszrh3UjKweGRxbIN6uwMfWPlr+KsjKriAe3B+1kTB3YW
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAH64QAJMH6NzwZrxCo7mS42sDdykOr/hQ
+Jd8hkwJweDs5IAPU+WK9yPLHuEh6JNGEID2xHX7fIPxYBeAWVQ3oUlVmw25t5cNJ
+XdIlFeLm0Kw5vi+l8hsTu1EffeinL2RFrwFbeIRKCNyCTeG8lzaEr84OOyHBfH6j
+SNMYwH+Kfcyo6FUtyOU4B8cOcsP5EBp+nwhAAZ615OmyfQRDsJzXSByJ1M0gu7lh
+vMNHnWt0pzqyWiP+FnabtrQKD1A6g8aA9WRcSYL08bjSiQoWZjJwcS9a8QbtLWQJ
+pq4lQ7PLnj0rs8le+C9dh2b5rJV5go270ppZt072HXS9UzBAwHlZZ7FEH5uJCq25
+DS1q1B+cuMkLo5vTYy+FqGG+ycUNCOJFxPvBL3hx2LQlhxBDNkj/34QAQN2fWsnz
+AEv7XN7veSIKbrIVD9e1VxWHmy3H3fYW6jQweAI8ybmPnXfVTqmcwAhsj1/WynQn
+83KjRlqy/PBENnnIGvuIZKY7X6QC6Hdmi9134zi/LdY7K4KQ8ZU5VqAtT3Rfbafn
+OasKq7V86y9Q4MwI8m8g5nO+9abMqqmcwDYCZbHsmqMnKH2HctuhF2obGYMX1DR1
+zuQFxxgsZRxZYuCk86DJ6ExZ8pLgOdancQ/avm8XVWwcHGw6W9ex6+jzR4VtvXqy
+kIPRXQfv2ELE7Em9
+-----END PGP SIGNATURE-----
