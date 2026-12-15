@@ -23,7 +23,7 @@ image:
   repository: kubelauncher/rabbitmq
   # renovate: image=ghcr.io/kubelauncher/rabbitmq
   tag: "4.3.6"
-  digest: "sha256:0be1ac452d553efde6b7d5ddcfdd6b735a142589202281916a601c652b5fab10"
+  digest: "sha256:b3ab7eac903a9fcd7630946b36ae07807ac0f69a360cb686cc031d1e56f35729"
   pullPolicy: Always
   pullSecrets: []
 

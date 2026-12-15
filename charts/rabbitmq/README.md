@@ -126,7 +126,7 @@ helm uninstall my-rmq
 | httpRoute.parentRefs.namespace | string | `"traefik"` |  |
 | httpRoute.path | string | `"/"` |  |
 | httpRoute.pathType | string | `"PathPrefix"` |  |
-| image.digest | string | `"sha256:0be1ac452d553efde6b7d5ddcfdd6b735a142589202281916a601c652b5fab10"` |  |
+| image.digest | string | `"sha256:b3ab7eac903a9fcd7630946b36ae07807ac0f69a360cb686cc031d1e56f35729"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
