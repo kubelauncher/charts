@@ -93,7 +93,7 @@ helm uninstall my-kafka
 | global.imageRegistry | string | `""` |  |
 | global.storageClass | string | `""` |  |
 | heapOpts | string | `"-Xmx512m -Xms512m"` |  |
-| image.digest | string | `"sha256:5ce73820a18f39f85efd463ac2b7cb2006f63445a9e9d3cda2131667e8c4cbd0"` |  |
+| image.digest | string | `"sha256:b1105462670c886b4c5ea0f64ee34c231e719f806ea67a890ab5f8ec86b719a6"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
