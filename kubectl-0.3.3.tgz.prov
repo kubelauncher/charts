@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: added
+      description: Add GPG provenance signing for Helm repo
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 1.37.1
+description: Kubectl CLI utility container for Kubernetes jobs and CronJobs
+home: https://github.com/kubelauncher/charts
+icon: https://cdn.simpleicons.org/kubernetes
+keywords:
+- - kubectl
+- - kubernetes
+- - cli
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: kubectl
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.3.3
+
+...
+files:
+  kubectl-0.3.3.tgz: sha256:95a35b20c1963becf1caa30cafe6c54ae0dffebec3b77780afdca122039c8caa
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIOsyCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnyLVw7NsF0mWuYOUSnqctHoK1mRvUJUU++2mepPL+MFEW
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAp9gP/jw1eqV2DddivxW13guD4oPxlVR2
+25/UbSInf5YR1MwJGyuAGmP6Sjk9PGyywkZ1eY6+jDX604gA/Am/z2JbKF66fvjG
+pDHtlvLHpBtg1j3XQmLNUU6g7FMsBfHPo7m78RunkDBi24b7sBp7tPzgbbpuXINR
+8TmymQ6fKIijVbJDkeeCIGywskMmCNnfoLgf9OLFHIkivwY5w+gprXD8ch3M87Ax
+HEMp1N0XEHaSpjlComlZtcaRMKxW8mEdB0gIF66D7T/Nci3Harc9KAKiKQRuje76
+iTPV+ozUTDJpgD3feSydyyj2EJ3X4HBEQyohY3tTsOBaNybYFD9Dq1MHZN3CSBzb
+sNYMZyPpTdYe+LZOpMp6HDKdKwiOFAO7d5+w3tQDepdi5BNm2zLGjuZc4PoGRiS9
+ZVVtaC+hKtgzyMZ5w9euuIpKp9jzvbOUPrb18aa2gfOh/BZK/FL/ugXK6/M0IlMN
+29UM8ffzgLx2UqA4qDJgZV98MhZlBOjYwciViisa5fVfcg0o3AUNPjPCX2TGx/Dg
+W7FmRBWQISlji79ozB1d2F2EMaxEuAV3zAI9O9tthZAKsZ5zWRKHzltNLGk5dB4R
+373B0PDodP5a3+1YmWjQ3OvRuuoqMpAZwV5JYYHf/DrVe3bCZPPOVBx7CYhCfNqA
+Q0yv9oMHa6EhRp51
+-----END PGP SIGNATURE-----

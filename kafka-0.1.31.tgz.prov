@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: added
+      description: Add GPG provenance signing for Helm repo
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 3.9.0
+description: Apache Kafka distributed streaming platform
+home: https://github.com/kubelauncher/charts
+icon: https://cdn.simpleicons.org/apachekafka
+keywords:
+- - kafka
+- - streaming
+- - messaging
+- - event
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: kafka
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.1.31
+
+...
+files:
+  kafka-0.1.31.tgz: sha256:e52a7162a2a17a5ef06db1061ebc797346b9e7da9ed02da09ed4243cccdaa999
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIOsyCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jn5twSQnUvZpw8etHlVZr1bM2jKAVdbMaoBRLnUdYS9wkW
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAOmEQAL4NaMqAVJglrHbAH1AkMhpoQE6H
+ULM/kwlRBq3Fcy//JmyRPyjChkwHC657rV/xzDiYLEx5c9F04wXCJckPow7EDw14
+Lh+ZvNJD45DvIxMP/cJWh+qr9orL5BrEtORlXBqPTFKbbU0zbj0Y1FhB5pwvijzf
+uWGP1r7S2S4VDY+F0hD6tLTrOO2IL7PLtGUNmrpeUbSsNVJkKmnkmHcg/8OSJRr1
+B+qxvhbflGj26yNxmaCDnK/6fjQ3F1VQI/whcdZsT9MnMVWBckeX6wGENibMyd6J
+LpJddS9MgYKV4OztmaSqpcyAIKVTZCvCqiTTpMIMfh4U/hcGJe106gb8CQGs+y4C
+jMQxwcmmOqzlRJn4QUuwmqKSh4tjnXGSXKYxLY/rENO7JHWC+ZoacBgH9N7phZAP
+5pSClS+qP1HGU02xX8rR/OvfU2Y2pAXmRG0cU2XrPCqyikYHQLDXnNWhw9hL56+/
+CoXGcw914oBmEx2Qgi3WN1b9Z2PraTzUVnhMln0FsonCk5UvOZ/gYl5J9vmcAuIz
+a3gTEj+HKNf0bFnQ+GPU5/LG+tbJTyhWRNsc1oGYgjVjvk8xR3DPRPKJZJp4P737
+hUlDalKE6PjSlT2BkVlabw773GenqklJm0Klp0nTSyVU93pPPaCB1H4m43t5RIek
+fTlbLVG/777WIlzv
+-----END PGP SIGNATURE-----

@@ -1,0 +1,53 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: changed
+      description: Rebuild mariadb image (updated base OS)
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 13.0.2
+description: MariaDB relational database
+home: https://github.com/kubelauncher/charts
+icon: https://cdn.simpleicons.org/mariadb
+keywords:
+- - mariadb
+- - database
+- - sql
+- - mysql
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: mariadb
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 1.0.3
+
+...
+files:
+  mariadb-1.0.3.tgz: sha256:84d376c672fe9d79f7c42caa92856a2b8aa658deaba79bc6bb743b54a2e6ef9b
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIOsyCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnxJN3EbK76SjYQ5Z4t7VC++rZ9/YTqG3S45sP7ItPkqYW
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAtEkQAL7PDDM8MMhv9tEjoRvt776QKKjR
+cC/TrLA5QBzrDOBHp6mTlMZkbQUB6okLCMMAtaYYL1PlO58DZWYhbKVtFuEpSgpb
+gi6kWfegJpiOlk1q372/fOv2IT+Lp6mX/Tvx4WMeXiSh0+/3tVDKrsz8Y7QLDgIp
+4VfAnBRPdgSPG9YGq780wkwhlWZHBsx/1bnWZO8yHLUCuh+FelxVMNOuKDLhQoWM
+M5oBq32Jst+gGKdXMMZK1/Q976UhK82XBtyjyjdN5C+iJmwjoJmNhcbjnPnic+Cx
+v2ZhYZ+1sUFaE0l9w+6Jzc2LVuwWGf4A+ueLafAr2G77NOdyWOmzzoB4AhjJU6dP
+KPkUrmV3CeEdTIy8eqDW/QJPURMIL2mhDYSjG7VaFQL6l5KIRl0RC0zAG5/ViME2
+9EIKmG723LaZuTS+4/Wl3UkIlGa92hS7DR+JjnI1CwePFRxY0XvESAKBYSzJzaIK
+xs7IXICaemq7QqQJR5pMxE3UD4Pq68Rm/kZ/UvSSTm4I990ZqQAXY4bNk62+sTef
+5R9YKlpYbP4zx4uUw6C3hzWepq6PHveGpXCGGcMGsV+JyNu9m8JXW3ZTvxUq89Xa
+gf+JTxoVM4Vgz9ybazFcm1tJGyNDoo3glX1ZAmQ5NnMKQV8SwHhEeOcFNin3FJwA
+ukftkYV0X9swgA/p
+-----END PGP SIGNATURE-----

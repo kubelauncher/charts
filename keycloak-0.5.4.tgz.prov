@@ -1,0 +1,54 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: changed
+      description: Bump default resourcesPreset from nano to micro
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 26.8.2
+description: Keycloak identity and access management
+home: https://github.com/kubelauncher/charts
+icon: https://cdn.simpleicons.org/keycloak
+keywords:
+- - keycloak
+- - identity
+- - authentication
+- - oauth
+- - oidc
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: keycloak
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.5.4
+
+...
+files:
+  keycloak-0.5.4.tgz: sha256:354320316365ea2ad680bab1fb212d06b113f6f65294305f14199db798ddb2e6
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIOsyCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jn3nBFp6CJQbfyDjWnlVYs03kzu9hEkJtwnY9/VlfFNN8W
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAIFkP/017ITqYWx7qXvpxhg418ipZCBUv
+U6kcdTWS/UPhhebZkoZGw7hlB/ozZRdQzKC0EMdq8MxGKF0FusZnN5nkz80MocLD
+HJQ4blCoYS/wjX4bEtAoE4UGle/j5+7kXKWcpM4kIIGrwEkLxMoLEZK5byxiKhik
+hm+1Q/UDabjMZXh+nmUaEmwkxWIZ+V2CXM3OeMtSsD1DwdjomTrn3zGqaaot35Ke
+5L0l6HJovQdUIAV9g3zvtkWs8W8yQ1+21JguZJAwHSrJXdcZwu3hqVnEaOLD/6QM
+ZhW6DveMD9a/Nr1K4qSjkofgICho0fGBu8pphwPuYOkUXvp6MS0xaspDdvVUgp/N
+55j+F5CVQoYi7YQems64nAPqBkn97DukKw46nGTpZkHu0I3N5XIC3LZF587Y7R8o
+Soq1VcNSVQABG711fYW2AQODgnP/l364KMb7IZL1674ZOEf9IZ3Lw22cuqxpXFaD
+v2l5pgka8ijJthbAKhqUjbZk0sIcRtSoepjIiPeqB7AHVw6Ou2TBT+Jnej1+NZGs
+AYU2pmjqbwAZJ1UqWLwooYJ+2KlfsiqSr7aQfdiMdid28SRnH+Lsuj+flSSH0f2w
+PPCI4BBNPhPLjec3yPfz9BflrhX+KCmaHSCENGNrbLR6qxIGRSYsisPVcX6wEjAH
+vfD15fZZTBpAj1f5
+-----END PGP SIGNATURE-----
