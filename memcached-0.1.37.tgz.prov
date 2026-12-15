@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: added
+      description: Add Prometheus metrics with memcached-exporter sidecar and ServiceMonitor
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 1.6.45
+description: Memcached in-memory caching system
+home: https://github.com/kubelauncher/charts
+icon: https://www.vectorlogo.zone/logos/memcached/memcached-icon.svg
+keywords:
+- - memcached
+- - cache
+- - memory
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: memcached
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.1.37
+
+...
+files:
+  memcached-0.1.37.tgz: sha256:8cf3ce4018f6391308b1397725b12d6dc3682bbb4fa7fa3c1ba09e6d0faa4c7b
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrIPwCCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JngY4nq9dwLBLkP86Jp8VKE5c9aRb6u4YuykFOEdN0uyUW
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAjuAP/3vFMdLwCnkQAKkFSJOHKr7MKn88
+aC1OdSGVxCFvY7pt3VKmKI4Rk+EFE786APLqvBWI0ZCWLT8HrXJhye9qFnWRKdXL
+KIqVEY7INKPuFMQFWVv8QlJapeBVHjrr1kDfx+46Nu7ooO126yIxIU4/vgZZiJns
+5UJdQCMSljFQoksn8jyT390lpPnMqZlDey+1hvqd3rCTwhn80wnGdFb33N6dYoox
+d/Lh7GqoauNgmumJkxEjOKd9PH4HeLII5bGiOE3xTtfjg7nEvMnuJOzSdwEonTwR
+WLBoUyG6A2lwmeYqIUsTFdZ+pjP6tBwTwDVw56nkJzYAFmZy/NxPWNpRwxvPO4hG
+uSJzhE5xMSdAF8EyQH497RrGpr8pEqCfWFkZA22OB+cKISPU+gEXjcOKdk5coJM0
+8qWCH3oqKf8r8OoYnkoDAMXaMV91s0sgbjPKuMBAh7SNPqaxyUMYsPVG3YPF2nfj
+/VhPMOOU17H3efNmo7LFxPWgIgnVHG07mE9rXqP+rBm8JaO7ANNFdZQ4ojUdR0Gi
+7YJ1rTK3ftzHMSQMkxhx8DiojkqryzU9LhVAvevxZDfK2UGg2Ynf9sdfyVyRXnX7
+FLdGyLNeNkjMKRZLFnRGu/tu8LFtfJrgzeLSm2e3vSyRDFlj0CPQ/so7iT+x2HRU
+X1dkF/nOAfkd0Pzi
+-----END PGP SIGNATURE-----
