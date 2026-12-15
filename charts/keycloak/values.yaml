@@ -19,7 +19,7 @@ image:
   repository: kubelauncher/keycloak
   # renovate: image=ghcr.io/kubelauncher/keycloak
   tag: "26.8.2"
-  digest: "sha256:dfbf9ca5e3938b69ba902902acb11c8b294b0d6ee548f2b39077eaab2504c817"
+  digest: "sha256:91bf0184dcfe28e395baac70c53d62ae18aea847ab364f49ae62173378fb3716"
   pullPolicy: Always
   pullSecrets: []
 
