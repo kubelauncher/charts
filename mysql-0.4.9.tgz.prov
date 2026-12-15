@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+annotations:
+  artifacthub.io/changes: |
+    - kind: fixed
+      description: Pin image digest to the multi-arch manifest index (previous digest pointed to an amd64-only leaf, breaking arm64 pulls)
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/signKey: |
+    fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
+    url: https://kubelauncher.github.io/charts/cosign.pub
+apiVersion: v2
+appVersion: 8.4.11
+description: MySQL relational database
+home: https://github.com/kubelauncher/charts
+icon: https://cdn.simpleicons.org/mysql
+keywords:
+- - mysql
+- - database
+- - sql
+maintainers:
+- - email: platform@kubelauncher.com
+  name: kubelauncher
+  url: https://www.kubelauncher.com
+name: mysql
+sources:
+- - https://github.com/kubelauncher/docker
+- - https://github.com/kubelauncher/charts
+type: application
+version: 0.4.9
+
+...
+files:
+  mysql-0.4.9.tgz: sha256:eab40f40bbb93fdfbd6725565bf8cb17d7ed3f46b2047fba3f6cfca6aa3b4472
+
+-----BEGIN PGP SIGNATURE-----
+
+wsG5BAEBCgBtBYJrITRMCRALG2fMdpsl1UUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3Jn/+HNC/9QJzwsg13n3KI24ODkhwu8igTlaNOgofU/LH0W
+IQQu4ZQUvRoDt7JuY1MLG2fMdpsl1QAAA5gP/3JnBS37FKnvAGm0o9Ot5mVQ/Oop
+9KLdWK1M4Y973Sh8qvak3CAG2J47AA3mX3r8YRa2tX0rHllEp782JP3H8iyyzuI3
+JAnsLJXXpTp+8zT6lfYfegmZpyxPlb5eMO2u6HNMNC8wCG/uZ4uCQWllcVAh6V77
+G3Da/1nCZkbRM0phzK0IK6vUhWcIvMrRdT0xiSobTIa8zBAbv82gJSB3XOCk3B7C
+LZTeCaT0Ilpw0aN4PFssmBZDAUUfLS4Ggk5+ssJGWMGc1VmT4tgPyEhPZBgqr5+Q
+HwkHJIzhFjm+c/nDg2Ja1xm1M04SndEOztJwhKOlLYjrQM9g61XWtuFNNyPI1gbo
+6JN9wa+u4XILiWNGl4OavQVHf/zeJuFhNAJLob7xgbzRL1H+divbJlpwA1cBsqmT
+0cN8QMcj3QfgiTroIZz9OkTvAHudo2pj/x0UdtH3XsiqWtXIX4fdtZ8sIkOW6HLJ
+BuIUz8yEn/EcOBNZhqFc/7IdHOqxz8jrAWyiZsqOfPrDQlrurgi9Lnn8ZW1P3JIu
+Eke9EsCRSINBEGkyDObEb/sUZCLA3X968MQTxGCeptSivBtiVxEl7tJZ2kRJrDdt
+1kLVZWeRwEs6emRD0hV2VavdXPLbBc2/opZpStj5b5thpAtHtecdsTNLWF0+TJ7g
+wBZOslCR/wH301PY
+-----END PGP SIGNATURE-----
