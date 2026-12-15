@@ -41,7 +41,7 @@ image:
   repository: kubelauncher/mongodb
   # renovate: image=ghcr.io/kubelauncher/mongodb
   tag: "9.0.4"
-  digest: "sha256:037d89c137b62ba8e4bf2d24218bccd52ea9582b7380a8720990aa18b3eb8f78"
+  digest: "sha256:6906af51681e5fafaf1c89bc1c921fce3ece4921e3b71a117fadb49a36e1aecd"
   pullPolicy: Always
   pullSecrets: []
 
