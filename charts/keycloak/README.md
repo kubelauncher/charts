@@ -100,7 +100,7 @@ helm uninstall my-keycloak
 | httpRoute.parentRefs.namespace | string | `"traefik"` |  |
 | httpRoute.path | string | `"/"` |  |
 | httpRoute.pathType | string | `"PathPrefix"` |  |
-| image.digest | string | `"sha256:dfbf9ca5e3938b69ba902902acb11c8b294b0d6ee548f2b39077eaab2504c817"` |  |
+| image.digest | string | `"sha256:91bf0184dcfe28e395baac70c53d62ae18aea847ab364f49ae62173378fb3716"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
