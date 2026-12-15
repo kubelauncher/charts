@@ -22,8 +22,8 @@ image:
   registry: ghcr.io
   repository: kubelauncher/openldap
   # renovate: image=ghcr.io/kubelauncher/openldap
-  tag: "2.6.12"
-  digest: "sha256:8978aa002bc027c835a32535c5b722013be99948c33e02eecb28d866e99fa32e"
+  tag: "2.6.10"
+  digest: "sha256:5a321d6b8d116c8a5539201d91ede20be3b6d5ad0b9c3043f3dc185dc6d5f408"
   pullPolicy: Always
   pullSecrets: []
 
@@ -58,7 +58,7 @@ replicaCount: 1
 auth:
   adminPassword: ""
   existingSecret: ""
-  existingSecretPasswordKey: "ldap-admin-password"
+  existingSecretPasswordKey: "ldap-admin-password"  # pragma: allowlist secret
 
 ## @section OpenLDAP configuration parameters
 

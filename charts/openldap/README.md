@@ -81,12 +81,12 @@ helm uninstall my-ldap
 | global.imagePullSecrets | list | `[]` |  |
 | global.imageRegistry | string | `""` |  |
 | global.storageClass | string | `""` |  |
-| image.digest | string | `"sha256:8978aa002bc027c835a32535c5b722013be99948c33e02eecb28d866e99fa32e"` |  |
+| image.digest | string | `"sha256:5a321d6b8d116c8a5539201d91ede20be3b6d5ad0b9c3043f3dc185dc6d5f408"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
 | image.repository | string | `"kubelauncher/openldap"` |  |
-| image.tag | string | `"2.6.12"` |  |
+| image.tag | string | `"2.6.10"` |  |
 | initContainers | list | `[]` |  |
 | ldapAdminUsername | string | `"admin"` |  |
 | ldapRoot | string | `"dc=example,dc=org"` |  |

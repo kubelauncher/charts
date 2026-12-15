@@ -2,8 +2,8 @@ apiVersion: v2
 name: openldap
 description: OpenLDAP directory service
 type: application
-version: "0.2.0"
-appVersion: "2.6.12"
+version: "0.2.1"
+appVersion: "2.6.10"
 icon: https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/svg/openldap.svg
 home: https://github.com/kubelauncher/charts
 sources:
@@ -23,5 +23,5 @@ annotations:
     fingerprint: EE19FA216B8349AC017C5279B4C062080CDC2061C264EE92CF98300E39FD40A8
     url: https://kubelauncher.github.io/charts/cosign.pub
   artifacthub.io/changes: |
-    - kind: changed
-      description: Bump default resourcesPreset from nano to micro
+    - kind: fixed
+      description: Pin the maintained 2.6.10 image, which caps the open-files limit so slapd starts on containerd 2.x
