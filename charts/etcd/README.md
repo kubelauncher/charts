@@ -94,12 +94,12 @@ helm uninstall my-etcd
 | global.imagePullSecrets | list | `[]` |  |
 | global.imageRegistry | string | `""` |  |
 | global.storageClass | string | `""` |  |
-| image.digest | string | `"sha256:0a516e8086bd5829a1df9ce8d5783fe25b50fbd769d2d38c771ddeb601b5dea1"` |  |
+| image.digest | string | `"sha256:ffc23dbae7987dd94a81ed9ad4eebd9edff01bd575e1f1c98f7b12c71ef0633e"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
 | image.repository | string | `"kubelauncher/etcd"` |  |
-| image.tag | string | `"3.7.2"` |  |
+| image.tag | string | `"3.7.5"` |  |
 | initContainers | list | `[]` |  |
 | initialClusterState | string | `"new"` |  |
 | initialClusterToken | string | `"etcd-cluster"` |  |
