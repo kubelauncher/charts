@@ -2,8 +2,8 @@ apiVersion: v2
 name: etcd
 description: etcd distributed key-value store
 type: application
-version: "0.4.9"
-appVersion: "3.7.2"
+version: "0.4.10"
+appVersion: "3.7.5"
 icon: https://cdn.simpleicons.org/etcd
 home: https://github.com/kubelauncher/charts
 sources:
