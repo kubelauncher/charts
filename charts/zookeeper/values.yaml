@@ -23,7 +23,7 @@ image:
   repository: kubelauncher/zookeeper
   # renovate: image=ghcr.io/kubelauncher/zookeeper
   tag: "3.9.3"
-  digest: "sha256:9ddea25f05665c380d7b4da260b6cc5b57375dd76bea5cae6554a4d5725b639d"
+  digest: "sha256:d46e7b0b702e528e65e51c01ddfa72980999ca7ff9515363519929c1a2e1f137"
   pullPolicy: Always
   pullSecrets: []
 

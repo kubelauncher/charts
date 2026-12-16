@@ -92,7 +92,7 @@ helm uninstall my-zk
 | global.imagePullSecrets | list | `[]` |  |
 | global.imageRegistry | string | `""` |  |
 | global.storageClass | string | `""` |  |
-| image.digest | string | `"sha256:9ddea25f05665c380d7b4da260b6cc5b57375dd76bea5cae6554a4d5725b639d"` |  |
+| image.digest | string | `"sha256:d46e7b0b702e528e65e51c01ddfa72980999ca7ff9515363519929c1a2e1f137"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
