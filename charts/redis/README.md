@@ -180,7 +180,7 @@ helm uninstall my-redis
 | global.imageRegistry | string | `""` |  |
 | global.redis.password | string | `""` |  |
 | global.storageClass | string | `""` |  |
-| image.digest | string | `"sha256:e1dd09c140a4b1137ca00fe63d3c7fc3c0081605631602a975035b0e88505f4b"` |  |
+| image.digest | string | `"sha256:048ac0c615916e17cc8f2cfd38862646c9ab764793ed7b034b2a88a3df98a4a8"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
