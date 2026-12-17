@@ -81,12 +81,12 @@ helm uninstall my-job
 | fullnameOverride | string | `""` |  |
 | global.imagePullSecrets | list | `[]` |  |
 | global.imageRegistry | string | `""` |  |
-| image.digest | string | `"sha256:5c35f5b16e2e790b54d6b8d5a58cbc74e323eaa0bec573a2b0919e4268d32b78"` |  |
+| image.digest | string | `"sha256:8ddb624c07616e73f9daa1ce39438b2959be4a52bd67e390c51f1421f05e7f38"` |  |
 | image.pullPolicy | string | `"Always"` |  |
 | image.pullSecrets | list | `[]` |  |
 | image.registry | string | `"ghcr.io"` |  |
 | image.repository | string | `"kubelauncher/kubectl"` |  |
-| image.tag | string | `"1.37.1"` |  |
+| image.tag | string | `"1.37.4"` |  |
 | nameOverride | string | `""` |  |
 | namespaceOverride | string | `""` |  |
 | networkPolicy.additionalRules | list | `[]` |  |
