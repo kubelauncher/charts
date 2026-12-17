@@ -2,8 +2,8 @@ apiVersion: v2
 name: kubectl
 description: Kubectl CLI utility container for Kubernetes jobs and CronJobs
 type: application
-version: "0.3.3"
-appVersion: "1.37.1"
+version: "0.3.4"
+appVersion: "1.37.4"
 icon: https://cdn.simpleicons.org/kubernetes
 home: https://github.com/kubelauncher/charts
 sources:
